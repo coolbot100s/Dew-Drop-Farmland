@@ -1,6 +1,5 @@
 package cool.bot.dewdropfarmland.mixin;
 
-
 import cool.bot.dewdropfarmland.block.CustomFarmland;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
