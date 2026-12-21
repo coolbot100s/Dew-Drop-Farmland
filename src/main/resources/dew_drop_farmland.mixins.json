@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cool.bot.dewdropfarmland.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FarmlandMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
