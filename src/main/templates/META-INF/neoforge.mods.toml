@@ -10,12 +10,14 @@ displayURL="https://coolbot.carrd.co"
 authors="${mod_authors}"
 displayTest="IGNORE_SERVER_VERSION"
 description='''${mod_description}'''
-logoFile="logo.png"
+logoFile= "../../resources/logo.png"
+[[mixins]]
+config="${mod_id}.mixins.json"
 
-[[dependencies."${mod_id}"]]
-   modId="forge"
-   mandatory=true
-   versionRange="${forge_version_range}"
+[[dependencies.${mod_id}]]
+   modId="neoforge"
+   type="required"
+   versionRange="[${neo_version},)"
    ordering="NONE"
    side="BOTH"
 [[dependencies."${mod_id}"]]
@@ -27,6 +29,6 @@ logoFile="logo.png"
 [[dependencies."${mod_id}"]]
    modId="bots_lib"
    mandatory=true
-   versionRange="3.3"
+   versionRange=">=4.1"
    ordering="NONE"
    side="BOTH"
